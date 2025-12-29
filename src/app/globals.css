@@ -1,0 +1,69 @@
+@import "tailwindcss";
+
+:root {
+  --background: #F9F9F7;
+  --foreground: #1A1A1A;
+  --brand-beige: #F2EFE9;
+  --brand-grey: #6B6D6B;
+  --brand-blue-soft: #E5EBF0;
+  --brand-blue-accent: #2C3E50;
+}
+
+@theme inline {
+  --color-background: var(--background);
+  --color-foreground: var(--foreground);
+  --color-beige: var(--brand-beige);
+  --color-grey: var(--brand-grey);
+  --color-blue-soft: var(--brand-blue-soft);
+  --color-blue-accent: var(--brand-blue-accent);
+
+  --font-sans: var(--font-inter);
+  --font-serif: var(--font-cormorant);
+
+  --radius-brand: 0.5rem;
+  --shadow-brand: 0 4px 20px rgba(0, 0, 0, 0.05);
+}
+
+body {
+  background: var(--background);
+  color: var(--foreground);
+  font-family: var(--font-inter), sans-serif;
+  overflow-x: hidden;
+}
+
+h1,
+h2,
+h3,
+h4,
+h5,
+h6 {
+  font-family: var(--font-cormorant), serif;
+}
+
+.glass {
+  background: rgba(255, 255, 255, 0.7);
+  backdrop-filter: blur(12px);
+  -webkit-backdrop-filter: blur(12px);
+  border: 1px solid rgba(255, 255, 255, 0.3);
+}
+
+.soft-shadow {
+  box-shadow: var(--shadow-brand);
+}
+
+::-webkit-scrollbar {
+  width: 6px;
+}
+
+::-webkit-scrollbar-track {
+  background: var(--background);
+}
+
+::-webkit-scrollbar-thumb {
+  background: var(--brand-grey);
+  border-radius: 10px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: var(--brand-blue-accent);
+}
